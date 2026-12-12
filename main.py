@@ -9,9 +9,9 @@ no network, no API keys.
 import os
 
 ENTRY = (
-    "Restart Required to Install Updates. Your 47 unsaved tabs and the "
-    "email you were mid-sentence on will close in 10 minutes. The Snooze "
-    "button is decorative \u2014 we were doing this anyway."
+    "Restart Required to Install Updates. In 10 minutes we close your "
+    "47 unsaved tabs and that half-written email. The Snooze button is "
+    "decorative \u2014 we were doing this anyway."
 )
 
 
